@@ -4,6 +4,7 @@
 
 * Fixed the `tinytable::tt()` example in the [Get started](https://sayuks.github.io/quartabs/vignettes/get_started.html), which showed the JavaScript of `{tinytable}` as text instead of a table (#16).
 * Added an `lt::lt()` example to the tables section of the [Get started](https://sayuks.github.io/quartabs/vignettes/get_started.html) (#16).
+* Documented how to make tabsets work in SharePoint and OneDrive in the [Get started](https://sayuks.github.io/quartabs/vignettes/get_started.html) (#17).
 
 # quartabs 0.2.0
 
