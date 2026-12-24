@@ -950,6 +950,26 @@ tables |>
   )
 ```
 
+## SharePoint and OneDrive
+
+SharePoint and OneDrive for work or school can show HTML files, but they block some of the resources that Quarto embeds. Tabsets then turn into plain lists with all tab panels visible. The Quarto extension [sharepoint-html](https://github.com/sayuks/quarto-sharepoint-html) solves this. Install it with:
+
+```bash
+quarto add sayuks/quarto-sharepoint-html
+```
+
+Then add the filter to the document. `embed-resources: true` is required.
+
+```yaml
+filters:
+  - sharepoint-html
+format:
+  html:
+    embed-resources: true
+```
+
+`gt::opt_interactive()`, `{DT}`, `{reactable}` and `{plotly}` also work this way. `{leaflet}` needs an additional function, which comes with the extension. See its [README](https://github.com/sayuks/quarto-sharepoint-html#readme) for details and limitations.
+
 ## References
 
 As this function is focused on quickly and dynamically generating tabsets
